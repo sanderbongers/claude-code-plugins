@@ -3,9 +3,7 @@
 A [mod](https://code.claude.com/docs/en/plugins/mods/overview) for Claude Code that adds a row above the prompt showing
 how full your context is.
 
-```text
-Context 71%  260k / 367k  Idle 1 h 5 min: cache expired  [Compact]
-```
+![The row above the prompt, highlighted as a warning: Context 71%, 260k / 367k, Idle 1 h 5 min: cache expired, and a Compact button](images/row-idle.png)
 
 - **See auto-compaction coming.** The row measures your context against the point where Claude Code compacts it, and
   offers a button once you get close, so you can compact at a moment that suits you.
@@ -49,6 +47,10 @@ row and refuses the subagent resumes described below. It doesn't read files or m
 That limit follows your `/autocompact` and `/model` settings. With auto-compaction off, the row measures against the
 model's context window instead.
 
+While the context is small, the row is dimmed:
+
+![The dimmed row above the prompt: Context 12%, 45k / 367k](images/row-quiet.png)
+
 The row changes as the context grows. Each step starts at a token count or a percentage, whichever comes first:
 
 | Context             | What changes                        |
@@ -62,6 +64,8 @@ have already typed something, the button asks you to clear the prompt first.
 
 If you have a command or skill named `handoff`, a **Handoff** button appears next to **Compact** and puts `/handoff` in
 the prompt in the same way.
+
+![The row with a Handoff button next to the Compact button](images/row-handoff.png)
 
 ### Idle hint
 
