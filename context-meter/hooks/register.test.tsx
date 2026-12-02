@@ -90,9 +90,7 @@ test('the band shows the idle hint after an hour without a request', async ($, o
 
   for (const surface of ['terminal', 'desktop'] as const) {
     const idle = await mountBand($, surface)
-    expect((await idle.find({ type: 'Text', text: /Idle/ }))?.text).toBe(
-      'Idle 1 h 1 min: the next message re-sends about 302k uncached',
-    )
+    expect((await idle.find({ type: 'Text', text: /Idle/ }))?.text).toBe('Idle 1 h 1 min: cache expired')
     await idle.unmount()
   }
 })
@@ -177,7 +175,7 @@ test("under a helper's transcript the band is about that helper", async ($, on) 
 
   const band = await mountBand($, 'desktop', { view: { agentId: 'a1' } })
   const texts = (await band.findAll({ type: 'Text' })).map(text => text.text)
-  expect(texts).toEqual(['Helper context 302k', 'Idle 6 min: the next message re-sends about 302k uncached'])
+  expect(texts).toEqual(['Helper context 302k', 'Idle 6 min: cache expired'])
   expect(await band.findAll({ type: 'Button' })).toEqual([])
   await band.unmount()
 

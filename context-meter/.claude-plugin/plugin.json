@@ -1,6 +1,6 @@
 {
   "name": "context-meter",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Shows context usage above the prompt, warns when it runs high or when the prompt cache has expired, and keeps Claude from resuming a subagent whose cache has expired.",
   "author": { "name": "Sander Bongers", "url": "https://github.com/sanderbongers" },
   "repository": "https://github.com/sanderbongers/claude-code-plugins",

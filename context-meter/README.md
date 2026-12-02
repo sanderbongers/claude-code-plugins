@@ -4,7 +4,7 @@ A [mod](https://code.claude.com/docs/en/plugins/mods/overview) for Claude Code t
 how full your context is.
 
 ```text
-Context 71%  260k / 367k  Idle 1 h 5 min: the next message re-sends about 260k uncached  [Compact]
+Context 71%  260k / 367k  Idle 1 h 5 min: cache expired  [Compact]
 ```
 
 - **See auto-compaction coming.** The row measures your context against the point where Claude Code compacts it, and
@@ -70,10 +70,11 @@ only for what is new. The cache lasts five minutes or an hour after your last re
 Once it has expired and the context holds 100k tokens or more, the row adds:
 
 ```text
-Idle 1 h 5 min: the next message re-sends about 260k uncached
+Idle 1 h 5 min: cache expired
 ```
 
-That is a good moment to compact or to continue in a new chat.
+Your next message then sends the whole context, the amount shown at the start of the row, at full price. That is a good
+moment to compact or to continue in a new chat.
 
 ### Subagents
 

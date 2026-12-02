@@ -86,8 +86,8 @@ const describe = (current: Fill) => {
   return `Context ${percent}%  ${formatTokens(current.tokens)} / ${formatTokens(current.size)}`
 }
 
-const describeIdle = (step: Step, at: number) =>
-  `Idle ${formatIdle(at - step.at)}: the next message re-sends about ${formatTokens(step.tokens)} uncached`
+// The context figure beside the hint already says how much the next request re-sends.
+const describeIdle = (step: Step, at: number) => `Idle ${formatIdle(at - step.at)}: cache expired`
 
 // A summary breakdown is estimated locally. A failed read keeps the last known size.
 const refreshCompactionSize = async ($: Pick<CoreEngineInterface, 'session' | 'state'>) => {
