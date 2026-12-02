@@ -1,0 +1,12 @@
+{
+  "name": "sanderbongers",
+  "description": "Claude Code plugins by Sander Bongers.",
+  "owner": { "name": "Sander Bongers", "url": "https://github.com/sanderbongers" },
+  "plugins": [
+    {
+      "name": "context-meter",
+      "source": "./context-meter",
+      "description": "Shows context usage above the prompt and warns when the prompt cache has expired."
+    }
+  ]
+}

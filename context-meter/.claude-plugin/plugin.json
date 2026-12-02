@@ -1,0 +1,18 @@
+{
+  "name": "context-meter",
+  "version": "0.5.0",
+  "description": "Shows context usage above the prompt, warns when it runs high or when the prompt cache has expired, and keeps Claude from resuming a subagent whose cache has expired.",
+  "author": { "name": "Sander Bongers", "url": "https://github.com/sanderbongers" },
+  "repository": "https://github.com/sanderbongers/claude-code-plugins",
+  "license": "MIT",
+  "keywords": ["mod", "context", "tokens", "prompt-cache", "compaction"],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "refuse_expired_resumes": {
+      "type": "boolean",
+      "title": "Refuse expired subagent resumes",
+      "description": "Keep Claude from resuming a subagent that holds 100k tokens or more after its prompt cache has expired.",
+      "default": true
+    }
+  }
+}
