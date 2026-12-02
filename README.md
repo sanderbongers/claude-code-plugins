@@ -1,6 +1,7 @@
 # Claude Code plugins
 
-Plugins for [Claude Code](https://code.claude.com/docs/en/overview) by Sander Bongers.
+Plugins for [Claude Code](https://code.claude.com/docs/en/overview) by
+[sanderbongers](https://github.com/sanderbongers).
 
 | Plugin                                   | What it does                                                                                  |
 | ---------------------------------------- | --------------------------------------------------------------------------------------------- |

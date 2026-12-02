@@ -1,7 +1,7 @@
 {
   "name": "sanderbongers",
-  "description": "Claude Code plugins by Sander Bongers.",
-  "owner": { "name": "Sander Bongers", "url": "https://github.com/sanderbongers" },
+  "description": "Claude Code plugins by sanderbongers.",
+  "owner": { "name": "sanderbongers", "url": "https://github.com/sanderbongers" },
   "plugins": [
     {
       "name": "context-meter",
